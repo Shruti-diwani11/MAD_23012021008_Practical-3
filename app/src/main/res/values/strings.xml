@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MAD_23012021008_Practical-3</string>
+    <string name="login">LOGIN</string>
+    <string name="full_name">User Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="city">City</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="register">Register</string>
+    <string name="account">Do you have an account?</string>
+</resources>
